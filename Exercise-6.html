@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise6</title>
+</head>
+<body>
+    <script>
+        function square(num) {
+            function multiply(num) {
+                return num * num;
+            }
+            return multiply;
+        }
+        let squarelt = square(5);
+        alert("the square of 5 = " + squarelt(5));
+    </script>
+    
+</body>
+</html>
